@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="134" viewBox="0 0 820 134" role="img" aria-labelledby="title desc">
+<title id="title">Expanded study design</title>
+<desc id="desc">Twelve development and four held-out families each contribute five cases. Seven strategies per case give 560 outcomes, checked against raw state and a repeat.</desc>
+<style>
+@media (prefers-color-scheme: dark) {
+[fill="#202935"] { fill: #e1e7ef; }
+[fill="#465565"] { fill: #bac6d3; }
+[fill="#245a88"] { fill: #8ec3ed; }
+[fill="#a44421"] { fill: #ffac8a; }
+[stroke="#202935"] { stroke: #e1e7ef; }
+[stroke="#657586"] { stroke: #9cabb9; }
+}
+</style>
+<defs>
+<marker id="a202935" viewBox="0 0 9 8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8"><path d="M0 0L9 4L0 8Z" fill="#202935"/></marker>
+<marker id="a245a88" viewBox="0 0 9 8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8"><path d="M0 0L9 4L0 8Z" fill="#245a88"/></marker>
+<marker id="aa44421" viewBox="0 0 9 8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8"><path d="M0 0L9 4L0 8Z" fill="#a44421"/></marker>
+</defs>
+<g font-family="Arial, Helvetica, sans-serif" fill="none">
+<rect x="8" y="4" width="238" height="50" fill="none" stroke="#657586"/>
+<text x="127.0" y="25.0" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">16 graph families</text>
+<text x="127.0" y="43.0" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">12 development, 4 held out</text>
+<rect x="291" y="4" width="238" height="50" fill="none" stroke="#657586"/>
+<text x="410.0" y="25.0" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">80 configurations</text>
+<text x="410.0" y="43.0" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">5 conditions per family</text>
+<rect x="574" y="4" width="238" height="50" fill="none" stroke="#657586"/>
+<text x="693.0" y="25.0" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">7 paired strategies</text>
+<text x="693.0" y="43.0" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">Clone both stores per case</text>
+<rect x="574" y="80" width="238" height="50" fill="none" stroke="#657586"/>
+<text x="693.0" y="101.0" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">560 deterministic runs</text>
+<text x="693.0" y="119.0" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">420 dev, 140 held out</text>
+<rect x="291" y="80" width="238" height="50" fill="none" stroke="#657586"/>
+<text x="410.0" y="101.0" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">Measure outcomes</text>
+<text x="410.0" y="119.0" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">State, exposure, retention</text>
+<rect x="8" y="80" width="238" height="50" fill="none" stroke="#657586"/>
+<text x="127.0" y="101.0" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">Verify and reproduce</text>
+<text x="127.0" y="119.0" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">Raw replay and 560 matches</text>
+<path d="M246 29H291" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)"/>
+<path d="M529 29H574" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)"/>
+<path d="M693 54V80" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)"/>
+<path d="M574 105H529" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)"/>
+<path d="M291 105H246" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)"/>
+</g></svg>

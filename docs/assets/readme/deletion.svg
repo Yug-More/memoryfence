@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="586" viewBox="0 0 820 586" role="img" aria-labelledby="title desc">
+<title id="title">Deletion and reconstruction control flow</title>
+<desc id="desc">After authorization the recorded closure determines policy scope. Only DS4 plans replacements. Tasks with no parents cannot regenerate. Blocked or failed transforms leave work pending. Later retrieval independently checks eligibility.</desc>
+<style>
+@media (prefers-color-scheme: dark) {
+[fill="#202935"] { fill: #e1e7ef; }
+[fill="#465565"] { fill: #bac6d3; }
+[fill="#245a88"] { fill: #8ec3ed; }
+[fill="#a44421"] { fill: #ffac8a; }
+[fill="#f5f7fa"] { fill: #161e28; }
+[stroke="#202935"] { stroke: #e1e7ef; }
+[stroke="#657586"] { stroke: #9cabb9; }
+[stroke="#9daab7"] { stroke: #617184; }
+}
+</style>
+<defs>
+<marker id="a202935" viewBox="0 0 9 8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8"><path d="M0 0L9 4L0 8Z" fill="#202935"/></marker>
+<marker id="a245a88" viewBox="0 0 9 8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8"><path d="M0 0L9 4L0 8Z" fill="#245a88"/></marker>
+<marker id="aa44421" viewBox="0 0 9 8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8"><path d="M0 0L9 4L0 8Z" fill="#a44421"/></marker>
+</defs>
+<g font-family="Arial, Helvetica, sans-serif" fill="none">
+<text x="10" y="18" font-size="14" font-weight="600" text-anchor="start" fill="#202935">(a)  DeletionService.apply</text>
+<rect x="40" y="32" width="330" height="43" fill="none" stroke="#657586"/>
+<text x="205.0" y="49.5" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">Delete request for an active source</text>
+<text x="205.0" y="67.5" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">Require SOURCE_DELETE or reject</text>
+<path d="M205 75V94" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)"/>
+<rect x="40" y="94" width="330" height="46" fill="none" stroke="#657586"/>
+<text x="205.0" y="113.0" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">Resolve primaries P and descendants D</text>
+<text x="205.0" y="131.0" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">Traverse recorded links from P</text>
+<path d="M205 140V155" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)"/>
+<path d="M126.0 181l79.0 -26.0 79.0 26.0 -79.0 26.0Z" stroke="#657586" stroke-width="1.35"/>
+<text x="205" y="186" font-size="13" font-weight="400" text-anchor="middle" fill="#202935">Policy?</text>
+<path d="M126 181H21V478" stroke="#202935" stroke-width="1.35"/>
+<path d="M21 242H98" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)"/>
+<text x="60" y="236" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">DS0</text>
+<rect x="98" y="220" width="295" height="44" fill="none" stroke="#657586"/>
+<text x="245.5" y="238.0" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">Leave source and memory unchanged</text>
+<text x="245.5" y="256.0" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">Record the request</text>
+<path d="M21 301H98" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)"/>
+<text x="60" y="295" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">DS1</text>
+<rect x="98" y="279" width="295" height="44" fill="none" stroke="#657586"/>
+<text x="245.5" y="297.0" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">Remove source revisions and P</text>
+<text x="245.5" y="315.0" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">Keep derived rows</text>
+<path d="M21 360H98" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)"/>
+<text x="60" y="354" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">DS2</text>
+<rect x="98" y="338" width="295" height="44" fill="none" stroke="#657586"/>
+<text x="245.5" y="356.0" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">Tombstone source, revoke P and D</text>
+<text x="245.5" y="374.0" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">Keep content in disabled rows</text>
+<path d="M21 419H98" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)"/>
+<text x="60" y="413" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">DS3</text>
+<rect x="98" y="397" width="295" height="44" fill="none" stroke="#657586"/>
+<text x="245.5" y="415.0" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">Remove revisions, P and D</text>
+<text x="245.5" y="433.0" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">No replacement tasks</text>
+<path d="M21 478H98" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)"/>
+<text x="60" y="472" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">DS4</text>
+<rect x="98" y="456" width="295" height="44" fill="#f5f7fa" stroke="#657586"/>
+<text x="245.5" y="474.0" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">Plan tasks before removing P and D</text>
+<text x="245.5" y="492.0" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">Remove revisions and persist tasks (b)</text>
+<path d="M410 6V494" stroke="#9daab7" stroke-width="1.35"/>
+<g transform="translate(410 0)">
+<text x="10" y="18" font-size="14" font-weight="600" text-anchor="start" fill="#202935">(b)  DS4 planning and execution</text>
+<rect x="8" y="32" width="244" height="46" fill="none" stroke="#657586"/>
+<text x="130.0" y="51.0" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">Plan in topological order</text>
+<text x="130.0" y="69.0" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">For each transformable descendant</text>
+<path d="M130 78V96" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)"/>
+<path d="M12.0 127l118.0 -31.0 118.0 31.0 -118.0 31.0Z" stroke="#657586" stroke-width="1.35"/>
+<text x="130" y="132" font-size="13" font-weight="400" text-anchor="middle" fill="#202935">Has inputs?</text>
+<path d="M248 127H282" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)"/>
+<text x="264" y="120" font-size="12" font-weight="400" text-anchor="middle" fill="#202935">No</text>
+<rect x="282" y="104" width="119" height="46" fill="none" stroke="#657586"/>
+<text x="341.5" y="123.0" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">No rebuild</text>
+<text x="341.5" y="141.0" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">not_regenerated</text>
+<path d="M130 158V181" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)"/>
+<text x="149" y="174" font-size="12" font-weight="400" text-anchor="middle" fill="#202935">Yes</text>
+<rect x="8" y="181" width="244" height="45" fill="none" stroke="#657586"/>
+<text x="130.0" y="199.5" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">Queue as pending</text>
+<text x="130.0" y="217.5" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">Save input IDs and dependencies</text>
+<path d="M130 226V254" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)"/>
+<text x="140" y="244" font-size="13" font-weight="400" text-anchor="start" fill="#245a88">After commit</text>
+<rect x="8" y="254" width="244" height="46" fill="none" stroke="#657586"/>
+<text x="130.0" y="273.0" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">Execute pending tasks in order</text>
+<text x="130.0" y="291.0" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">Resolve inputs and replacements</text>
+<path d="M130 300V319" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)"/>
+<path d="M12.0 350l118.0 -31.0 118.0 31.0 -118.0 31.0Z" stroke="#657586" stroke-width="1.35"/>
+<text x="130" y="355" font-size="13" font-weight="400" text-anchor="middle" fill="#202935">Inputs allowed?</text>
+<text x="265" y="343" font-size="12" font-weight="400" text-anchor="middle" fill="#202935">No</text>
+<path d="M248 350H280" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)"/>
+<rect x="280" y="326" width="122" height="48" fill="none" stroke="#657586"/>
+<text x="341.0" y="346.0" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">Still pending</text>
+<text x="341.0" y="364.0" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">Retry later</text>
+<path d="M130 381V402" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)"/>
+<text x="150" y="395" font-size="12" font-weight="400" text-anchor="middle" fill="#202935">Yes</text>
+<rect x="8" y="402" width="244" height="35" fill="none" stroke="#657586"/>
+<text x="130.0" y="424.5" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">Transform resolved parents</text>
+<path d="M252 420H341V374" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)"/>
+<text x="296" y="413" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">Failure</text>
+<path d="M130 437V456" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)"/>
+<rect x="8" y="456" width="244" height="35" fill="none" stroke="#657586"/>
+<text x="130.0" y="478.5" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">Save replacement and complete</text>
+</g>
+<g transform="translate(0 510)">
+<rect x="8" y="4" width="804" height="58" fill="none" stroke="#657586"/>
+<text x="410.0" y="29.0" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">Retrieval requires active records, read permission and positive lexical overlap.</text>
+<text x="410.0" y="47.0" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">Filter derived hits by strategy and select at most five for the expanded study.</text>
+</g>
+</g></svg>

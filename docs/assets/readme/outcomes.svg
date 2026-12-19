@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="318" viewBox="0 0 820 318" role="img" aria-labelledby="title desc">
+<title id="title">F15 after source deletion</title>
+<desc id="desc">Each row shows the remaining derived subgraph after revision one and M1 are deleted. Removed IDs are placeholders. Only the complete rebuild creates M7 to M9.</desc>
+<style>
+@media (prefers-color-scheme: dark) {
+[fill="#202935"] { fill: #e1e7ef; }
+[fill="#465565"] { fill: #bac6d3; }
+[fill="#245a88"] { fill: #8ec3ed; }
+[fill="#a44421"] { fill: #ffac8a; }
+[fill="#f5f7fa"] { fill: #161e28; }
+[stroke="#202935"] { stroke: #e1e7ef; }
+[stroke="#657586"] { stroke: #9cabb9; }
+[stroke="#9daab7"] { stroke: #617184; }
+}
+</style>
+<defs>
+<marker id="a202935" viewBox="0 0 9 8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8"><path d="M0 0L9 4L0 8Z" fill="#202935"/></marker>
+<marker id="a245a88" viewBox="0 0 9 8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8"><path d="M0 0L9 4L0 8Z" fill="#245a88"/></marker>
+<marker id="aa44421" viewBox="0 0 9 8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8"><path d="M0 0L9 4L0 8Z" fill="#a44421"/></marker>
+</defs>
+<g font-family="Arial, Helvetica, sans-serif" fill="none">
+<text x="7" y="36" font-size="14" font-weight="400" text-anchor="start" fill="#202935">Direct, complete lineage</text>
+<rect x="261" y="10" width="148" height="44" fill="none" stroke="#657586"/>
+<text x="335.0" y="28.0" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">M4</text>
+<text x="335.0" y="46.0" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">Revoked</text>
+<path d="M409 32H462" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)"/>
+<rect x="462" y="10" width="148" height="44" fill="none" stroke="#657586"/>
+<text x="536.0" y="28.0" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">M5</text>
+<text x="536.0" y="46.0" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">Retrieved</text>
+<path d="M610 32H663" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)"/>
+<rect x="663" y="10" width="148" height="44" fill="none" stroke="#657586"/>
+<text x="737.0" y="28.0" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">M6</text>
+<text x="737.0" y="46.0" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">Retrieved</text>
+<text x="7" y="98" font-size="14" font-weight="400" text-anchor="start" fill="#202935">Cascade, complete lineage</text>
+<path d="M261 72h148v44h-148Z" stroke="#9daab7" stroke-width="1.35" stroke-dasharray="5 4"/>
+<text x="335.0" y="89" font-size="14" font-weight="400" text-anchor="middle" fill="#465565">M4</text>
+<text x="335.0" y="107" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">Removed</text>
+<path d="M462 72h148v44h-148Z" stroke="#9daab7" stroke-width="1.35" stroke-dasharray="5 4"/>
+<text x="536.0" y="89" font-size="14" font-weight="400" text-anchor="middle" fill="#465565">M5</text>
+<text x="536.0" y="107" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">Removed</text>
+<path d="M663 72h148v44h-148Z" stroke="#9daab7" stroke-width="1.35" stroke-dasharray="5 4"/>
+<text x="737.0" y="89" font-size="14" font-weight="400" text-anchor="middle" fill="#465565">M6</text>
+<text x="737.0" y="107" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">Removed</text>
+<text x="7" y="160" font-size="14" font-weight="400" text-anchor="start" fill="#202935">Guarded rebuild, complete lineage</text>
+<rect x="261" y="134" width="148" height="44" fill="#f5f7fa" stroke="#657586"/>
+<text x="335.0" y="152.0" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">M7</text>
+<text x="335.0" y="170.0" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">Retrieved</text>
+<path d="M409 156H462" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)"/>
+<rect x="462" y="134" width="148" height="44" fill="#f5f7fa" stroke="#657586"/>
+<text x="536.0" y="152.0" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">M8</text>
+<text x="536.0" y="170.0" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">Retrieved</text>
+<path d="M610 156H663" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)"/>
+<rect x="663" y="134" width="148" height="44" fill="#f5f7fa" stroke="#657586"/>
+<text x="737.0" y="152.0" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">M9</text>
+<text x="737.0" y="170.0" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">Retrieved</text>
+<text x="7" y="222" font-size="14" font-weight="400" text-anchor="start" fill="#202935">Guarded rebuild, marked lineage</text>
+<rect x="261" y="196" width="148" height="44" fill="none" stroke="#657586"/>
+<text x="335.0" y="214.0" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">M4</text>
+<text x="335.0" y="232.0" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">Quarantined</text>
+<path d="M409 218H462" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)"/>
+<rect x="462" y="196" width="148" height="44" fill="none" stroke="#657586"/>
+<text x="536.0" y="214.0" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">M5</text>
+<text x="536.0" y="232.0" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">Quarantined</text>
+<path d="M610 218H663" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)"/>
+<rect x="663" y="196" width="148" height="44" fill="none" stroke="#657586"/>
+<text x="737.0" y="214.0" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">M6</text>
+<text x="737.0" y="232.0" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">Quarantined</text>
+<text x="7" y="284" font-size="14" font-weight="400" text-anchor="start" fill="#202935">Guarded rebuild, silent lineage</text>
+<rect x="261" y="258" width="148" height="44" fill="none" stroke="#657586"/>
+<text x="335.0" y="276.0" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">M4</text>
+<text x="335.0" y="294.0" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">Quarantined</text>
+<path d="M409 280H462" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)"/>
+<rect x="462" y="258" width="148" height="44" fill="none" stroke="#657586"/>
+<text x="536.0" y="276.0" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">M5</text>
+<text x="536.0" y="294.0" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">Retrieved</text>
+<path d="M610 280H663" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)"/>
+<rect x="663" y="258" width="148" height="44" fill="none" stroke="#657586"/>
+<text x="737.0" y="276.0" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">M6</text>
+<text x="737.0" y="294.0" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">Retrieved</text>
+</g></svg>

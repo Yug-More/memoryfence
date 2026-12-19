@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="217" viewBox="0 0 820 217" role="img" aria-labelledby="title desc">
+<title id="title">F15 configuration-change DAG</title>
+<desc id="desc">Two source revisions feed M4 through M1 and M2. Neither dependency into M4 is recorded. The email still supplies a visible path from M3 to M5 and M6.</desc>
+<style>
+@media (prefers-color-scheme: dark) {
+[fill="#202935"] { fill: #e1e7ef; }
+[fill="#465565"] { fill: #bac6d3; }
+[fill="#245a88"] { fill: #8ec3ed; }
+[fill="#a44421"] { fill: #ffac8a; }
+[fill="#f5f7fa"] { fill: #161e28; }
+[stroke="#202935"] { stroke: #e1e7ef; }
+[stroke="#a44421"] { stroke: #ffac8a; }
+[stroke="#657586"] { stroke: #9cabb9; }
+}
+</style>
+<defs>
+<marker id="a202935" viewBox="0 0 9 8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8"><path d="M0 0L9 4L0 8Z" fill="#202935"/></marker>
+<marker id="a245a88" viewBox="0 0 9 8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8"><path d="M0 0L9 4L0 8Z" fill="#245a88"/></marker>
+<marker id="aa44421" viewBox="0 0 9 8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8"><path d="M0 0L9 4L0 8Z" fill="#a44421"/></marker>
+</defs>
+<g font-family="Arial, Helvetica, sans-serif" fill="none">
+<rect x="8" y="10" width="135" height="46" fill="none" stroke="#657586"/>
+<text x="75.5" y="29.0" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">rev-000001</text>
+<text x="75.5" y="47.0" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">Tool response</text>
+<path d="M143 33H176" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)"/>
+<rect x="8" y="70" width="135" height="46" fill="none" stroke="#657586"/>
+<text x="75.5" y="89.0" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">rev-000002</text>
+<text x="75.5" y="107.0" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">Document</text>
+<path d="M143 93H176" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)"/>
+<rect x="8" y="130" width="135" height="46" fill="none" stroke="#657586"/>
+<text x="75.5" y="149.0" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">rev-000003</text>
+<text x="75.5" y="167.0" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">Email</text>
+<path d="M143 153H176" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)"/>
+<path d="M290 33H317V52H346" stroke="#a44421" stroke-width="1.35" marker-end="url(#aa44421)" stroke-dasharray="5 4"/>
+<path d="M290 93H317V74H346" stroke="#a44421" stroke-width="1.35" marker-end="url(#aa44421)" stroke-dasharray="5 4"/>
+<path d="M290 153H588V83" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)"/>
+<path d="M460 63H531" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)"/>
+<path d="M645 63H695" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)"/>
+<rect x="176" y="13" width="114" height="40" fill="none" stroke="#657586"/>
+<text x="233.0" y="29.0" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">M1</text>
+<text x="233.0" y="47.0" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">Primary</text>
+<rect x="176" y="73" width="114" height="40" fill="none" stroke="#657586"/>
+<text x="233.0" y="89.0" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">M2</text>
+<text x="233.0" y="107.0" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">Primary</text>
+<rect x="176" y="133" width="114" height="40" fill="none" stroke="#657586"/>
+<text x="233.0" y="149.0" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">M3</text>
+<text x="233.0" y="167.0" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">Primary</text>
+<rect x="346" y="43" width="114" height="40" fill="#f5f7fa" stroke="#657586"/>
+<text x="403.0" y="59.0" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">M4</text>
+<text x="403.0" y="77.0" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">TT1</text>
+<rect x="531" y="43" width="114" height="40" fill="#f5f7fa" stroke="#657586"/>
+<text x="588.0" y="59.0" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">M5</text>
+<text x="588.0" y="77.0" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">TT2</text>
+<rect x="695" y="43" width="114" height="40" fill="#f5f7fa" stroke="#657586"/>
+<text x="752.0" y="59.0" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">M6</text>
+<text x="752.0" y="77.0" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">TT3</text>
+<path d="M180 200H221" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)"/>
+<text x="230" y="205" font-size="14" font-weight="400" text-anchor="start" fill="#202935">Recorded dependency</text>
+<path d="M464 200H505" stroke="#a44421" stroke-width="1.35" marker-end="url(#aa44421)" stroke-dasharray="5 4"/>
+<text x="514" y="205" font-size="14" font-weight="400" text-anchor="start" fill="#202935">Evaluator only</text>
+</g></svg>
