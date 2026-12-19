@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="421" viewBox="0 0 820 421" role="img" aria-labelledby="title desc">
+<title id="title">Application and evaluation interfaces</title>
+<desc id="desc">Lifecycle operations use a trusted transaction across two SQLite stores. Operational containment reads only system.sqlite. The evaluator inspects both stores offline.</desc>
+<style>
+@media (prefers-color-scheme: dark) {
+[fill="#202935"] { fill: #e1e7ef; }
+[fill="#465565"] { fill: #bac6d3; }
+[fill="#245a88"] { fill: #8ec3ed; }
+[fill="#a44421"] { fill: #ffac8a; }
+[fill="#f5f7fa"] { fill: #161e28; }
+[stroke="#202935"] { stroke: #e1e7ef; }
+[stroke="#245a88"] { stroke: #8ec3ed; }
+[stroke="#657586"] { stroke: #9cabb9; }
+[stroke="#9daab7"] { stroke: #617184; }
+}
+</style>
+<defs>
+<marker id="a202935" viewBox="0 0 9 8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8"><path d="M0 0L9 4L0 8Z" fill="#202935"/></marker>
+<marker id="a245a88" viewBox="0 0 9 8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8"><path d="M0 0L9 4L0 8Z" fill="#245a88"/></marker>
+<marker id="aa44421" viewBox="0 0 9 8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8"><path d="M0 0L9 4L0 8Z" fill="#a44421"/></marker>
+</defs>
+<g font-family="Arial, Helvetica, sans-serif" fill="none">
+<text x="8" y="16" font-size="14" font-weight="600" text-anchor="start" fill="#202935">Memory lifecycle</text>
+<rect x="8" y="29" width="180" height="46" fill="none" stroke="#657586"/>
+<text x="98.0" y="48.0" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">workspace.memories</text>
+<text x="98.0" y="66.0" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">Primary extraction</text>
+<path d="M98 75V102" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)"/>
+<rect x="216" y="29" width="180" height="46" fill="none" stroke="#657586"/>
+<text x="306.0" y="48.0" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">memory.transforms</text>
+<text x="306.0" y="66.0" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">TransformService</text>
+<path d="M306 75V102" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)"/>
+<rect x="424" y="29" width="180" height="46" fill="none" stroke="#657586"/>
+<text x="514.0" y="48.0" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">memory.rederive</text>
+<text x="514.0" y="66.0" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">RederivationExecutor</text>
+<path d="M514 75V102" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)"/>
+<rect x="632" y="29" width="180" height="46" fill="none" stroke="#657586"/>
+<text x="722.0" y="48.0" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">workspace.deletion</text>
+<text x="722.0" y="66.0" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">DeletionService</text>
+<path d="M722 75V102" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)"/>
+<path d="M188 52H216" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)"/>
+<path d="M424 52H396" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)"/>
+<path d="M632 52H604" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)"/>
+<rect x="8" y="102" width="804" height="32" fill="#f5f7fa" stroke="#657586"/>
+<text x="410.0" y="123.0" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">storage.database.EpisodeDatabase.unit_of_work()     ·     attached SQLite transaction</text>
+<path d="M234 134V164" stroke="#245a88" stroke-width="1.35" marker-end="url(#a245a88)"/>
+<path d="M692 134V164" stroke="#245a88" stroke-width="1.35" marker-end="url(#a245a88)"/>
+<path d="M8 172v48a226.0 8 0 0 0 452 0v-48" stroke="#245a88" fill="#f5f7fa"/>
+<ellipse cx="234.0" cy="172" rx="226.0" ry="8" stroke="#245a88" fill="#f5f7fa"/>
+<text x="234.0" y="198" font-size="14" font-weight="600" text-anchor="middle" fill="#245a88">system.sqlite</text>
+<text x="234.0" y="215" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">Memories, recorded_provenance_links, tasks and events</text>
+<path d="M579 172v48a116.5 8 0 0 0 233 0v-48" stroke="#245a88" fill="#f5f7fa"/>
+<ellipse cx="695.5" cy="172" rx="116.5" ry="8" stroke="#245a88" fill="#f5f7fa"/>
+<text x="695.5" y="198" font-size="14" font-weight="600" text-anchor="middle" fill="#245a88">groundtruth.sqlite</text>
+<text x="695.5" y="215" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">True links, labels and deletion ledger</text>
+<path d="M559 145V411" stroke="#9daab7" stroke-width="1.35" stroke-dasharray="5 4"/>
+<path d="M459 199H506V251H602V279" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)" stroke-dasharray="5 4"/>
+<text x="515" y="225" font-size="13" font-weight="400" text-anchor="start" fill="#465565">copy</text>
+<path d="M800 223V279" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)" stroke-dasharray="5 4"/>
+<text x="176" y="267" font-size="14" font-weight="600" text-anchor="middle" fill="#202935">Operational reads</text>
+<text x="282" y="267" font-size="13" font-weight="400" text-anchor="start" fill="#245a88">RecordedProvenanceReader</text>
+<text x="700" y="269" font-size="14" font-weight="600" text-anchor="middle" fill="#202935">Offline evaluation</text>
+<path d="M89 227V280" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)"/>
+<path d="M274 228V280" stroke="#245a88" stroke-width="1.35" marker-end="url(#a245a88)"/>
+<text x="282" y="248" font-size="13" font-weight="400" text-anchor="start" fill="#245a88">system_read_session()</text>
+<rect x="8" y="280" width="158" height="46" fill="none" stroke="#657586"/>
+<text x="87.0" y="299.0" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">memory.retrieve</text>
+<text x="87.0" y="317.0" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">ACL and lexical rank</text>
+<rect x="192" y="280" width="168" height="46" fill="none" stroke="#657586"/>
+<text x="276.0" y="299.0" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">defenses.containment</text>
+<text x="276.0" y="317.0" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">Optional guard</text>
+<rect x="386" y="280" width="156" height="46" fill="none" stroke="#657586"/>
+<text x="464.0" y="299.0" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">agents.loop</text>
+<text x="464.0" y="317.0" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">AgentLoop</text>
+<rect x="192" y="358" width="168" height="46" fill="none" stroke="#657586"/>
+<text x="276.0" y="377.0" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">authorization.gateway</text>
+<text x="276.0" y="395.0" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">ToolGateway.submit</text>
+<rect x="8" y="358" width="158" height="46" fill="none" stroke="#657586"/>
+<text x="87.0" y="377.0" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">tools.sandbox</text>
+<text x="87.0" y="395.0" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">Local effects</text>
+<path d="M166 303H192" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)"/>
+<path d="M360 303H386" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)"/>
+<path d="M464 326V381H360" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)"/>
+<path d="M192 381H166" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)"/>
+<text x="411" y="372" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">proposal</text>
+<rect x="579" y="279" width="233" height="47" fill="none" stroke="#657586"/>
+<text x="695.5" y="298.5" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">evaluation.expanded</text>
+<text x="695.5" y="316.5" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">Paired state and retrieval metrics</text>
+<path d="M695 326V358" stroke="#202935" stroke-width="1.35" marker-end="url(#a202935)" stroke-dasharray="5 4"/>
+<text x="705" y="347" font-size="13" font-weight="400" text-anchor="start" fill="#465565">archive</text>
+<rect x="579" y="358" width="233" height="46" fill="none" stroke="#657586"/>
+<text x="695.5" y="377.0" font-size="14" font-weight="400" text-anchor="middle" fill="#202935">verify_expanded.py</text>
+<text x="695.5" y="395.0" font-size="13" font-weight="400" text-anchor="middle" fill="#465565">SQLite and result replay</text>
+</g></svg>
